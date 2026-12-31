@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-alabaster: #faf7f2;
+    --bg-stone: #f2ece3;
+    --bg-espresso: #161210;
+    --ink-primary: #181412;
+    --ink-muted: #655a53;
+    --accent-champagne: #b68656;
+    --accent-champagne-soft: #e6d3be;
+  }
+
+  html {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: #faf7f2;
+    color: #181412;
+    scroll-behavior: smooth;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-editorial {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+  }
+}
+
+.font-editorial {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+.font-sans-ui {
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+/* Defer layout & paint of offscreen sections for instant initial load on mobile & desktop */
+.cv-auto {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 850px;
+}
+
+/* Clean custom scrollbars for drawers and horizontal tabs */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
